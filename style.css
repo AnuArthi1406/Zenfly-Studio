@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+:root{--navy:#100a2b;--cream:#f6f0e7;--violet:#8b5cf6;--white:#fff}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Poppins',Arial,sans-serif;background:var(--cream);color:#000}
+.navbar{position:relative;z-index:10;width:100%;height:90px;padding:0 3.68% 0 4.86%;display:flex;align-items:center;justify-content:space-between;background:var(--white)}
+.brand{width:67.2px;height:70px;display:block;flex:0 0 auto}
+.brand img{display:block;width:100%;height:100%;object-fit:contain}
+.nav-links{display:flex;align-items:center;gap:29px;margin-left:auto;margin-right:clamp(40px,17.2vw,248px)}
+.nav-links a{color:#000;font-size:15px;font-weight:400;line-height:1;text-decoration:none;white-space:nowrap}
+.nav-links a:hover{color:var(--violet)}
+.quote-button{min-width:125px;height:42px;padding:0 18px;display:inline-flex;align-items:center;justify-content:center;border-radius:24px;background:var(--violet);color:var(--white);font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background-color 180ms ease,transform 180ms ease}
+.quote-button:hover{background:#7744e8;transform:translateY(-1px)}
+.hero{width:100%;height:620px;background:var(--navy)}
+.next-section{width:100%;min-height:236px;background:var(--cream)}
+.menu-toggle{display:none}
+@media(max-width:900px){.navbar{padding:0 24px}.nav-links{gap:18px;margin-right:28px}.nav-links a{font-size:13px}}
+@media(max-width:680px){
+ .navbar{height:76px;padding:0 20px}.brand{width:58px;height:60px}
+ .menu-toggle{width:40px;height:40px;padding:9px;border:0;background:transparent;display:flex;flex-direction:column;justify-content:center;gap:5px;cursor:pointer;margin-left:auto}
+ .menu-toggle span{width:22px;height:2px;display:block;background:var(--navy);border-radius:2px}
+ .nav-links{position:absolute;top:76px;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:10px 20px 18px;background:var(--white);box-shadow:0 12px 18px rgba(16,10,43,.08)}
+ .nav-links.is-open{display:flex}.nav-links a{padding:12px 4px;font-size:14px}
+ .quote-button{min-width:108px;height:38px;margin-left:10px;font-size:12px}
+ .hero{height:min(620px,68vh);min-height:420px}.next-section{min-height:180px}
+}
+@media(max-width:390px){.navbar{padding:0 14px}.quote-button{min-width:96px;padding:0 12px}}
